@@ -27,7 +27,7 @@ Built this because Claude kept eating my rate limits and I had no clue where my 
 
 <br/>
 
-#### [AcoustiQ ↗](https://github.com/Clash-Projects/acoustiq) &nbsp;<a href="https://github.com/Clash-Projects/acoustiq"><img src="https://img.shields.io/github/stars/Clash-Projects/acoustiq?style=flat-square&color=21262d&labelColor=161b22&logo=github&logoColor=00E5A3" height="22" alt="AcoustiQ Stars" /></a> &nbsp;<img src="https://img.shields.io/badge/suite-v1.0.0-00E5A3?style=flat-square&labelColor=161b22" height="22" alt="Status" />
+#### [AcoustiQ ↗](https://github.com/Clash-Projects/acoustiq) &nbsp;<a href="https://github.com/Clash-Projects/acoustiq"><img src="https://img.shields.io/github/stars/Clash-Projects/acoustiq?style=flat-square&color=21262d&labelColor=161b22&logo=github&logoColor=00E5A3" height="22" alt="AcoustiQ Stars" /></a> &nbsp;<img src="https://img.shields.io/badge/suite-v2.0.0-00E5A3?style=flat-square&labelColor=161b22" height="22" alt="Status" />
 Turns out half the "lossless 24-bit studio FLACs" on the internet are just 128kbps MP3s wearing a trench coat. Built a forensic suite with spectral roll-off analysis to catch fake audio imposters red-handed.
 
 ---
