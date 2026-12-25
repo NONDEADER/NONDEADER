@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 44" width="100%" height="44">
+  <style>
+    .title {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 24px;
+      font-weight: 700;
+      fill: #e6e1d6;
+      letter-spacing: -0.3px;
+    }
+    .accent-tag {
+      fill: #8fd6b5;
+    }
+    .glitch-text {
+      animation: microGlitch 6s ease-in-out infinite;
+      transform-origin: center;
+    }
+    @keyframes microGlitch {
+      0%, 90%, 96%, 100% {
+        transform: translate(0, 0);
+        filter: none;
+      }
+      91% {
+        transform: translate(-1.4px, 0.6px);
+        filter: drop-shadow(1.5px 0px 0px #8fd6b5) drop-shadow(-1.5px 0px 0px #a3c4f3);
+      }
+      93% {
+        transform: translate(1.4px, -0.6px);
+        filter: drop-shadow(-1.5px 0px 0px #8fd6b5) drop-shadow(1.5px 0px 0px #a3c4f3);
+      }
+      95% {
+        transform: translate(-0.8px, 0.3px);
+        filter: drop-shadow(1px 0px 0px #8fd6b5);
+      }
+    }
+  </style>
+  <g class="glitch-text">
+    <text x="50%" y="30" text-anchor="middle" class="title">
+      hey, I'm Ayush <tspan class="accent-tag">[nondeader]</tspan> 👾
+    </text>
+  </g>
+</svg>
